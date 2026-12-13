@@ -6,7 +6,7 @@
 Bot-detection sites see an ordinary person's browser, not a bot.</p>
 
 <p align="center">
-<a href="https://github.com/Kejitsu131223/sabix/releases/latest/download/Sabix.zip"><b>⬇️ Download Sabix for Windows</b></a>
+<a href="https://github.com/Kejitsu131223/sabix/releases/latest/download/Sabix.exe"><b>⬇️ Download Sabix for Windows</b></a>
 &nbsp;·&nbsp; Free to use &nbsp;·&nbsp; No account needed
 </p>
 
@@ -50,7 +50,7 @@ Run the same test yourself on the app's **Detection test** screen. These sites c
 
 ## What you can do with it
 
-- **Give your AI a real browser.** Claude, Cursor and other MCP apps get 62 browser tools: click, type, fill forms, read pages, take screenshots, download files.
+- **Give your AI a real browser.** Claude, Cursor and other MCP apps get 63 browser tools: click, type, fill forms, read pages, take screenshots, download files.
 - **Stay logged in.** Each profile keeps its own cookies, logins and identity. Log in by hand once, then let a script or an AI carry on in that same window.
 - **Work in the background.** The browser can run in a real but invisible window that never steals your keyboard, so you keep using your PC. When a site needs you (a CAPTCHA or a 2FA code) the window pops up, you do it, and it hides again.
 - **Proxies done properly.** HTTP and SOCKS5 with passwords. Timezone, language and WebRTC follow the proxy, so they don't give you away.
@@ -59,21 +59,41 @@ Run the same test yourself on the app's **Detection test** screen. These sites c
 
 ## Install
 
-1. Download **[Sabix.zip](https://github.com/Kejitsu131223/sabix/releases/latest/download/Sabix.zip)** (or pick a version from [Releases](https://github.com/Kejitsu131223/sabix/releases)).
-2. Unzip it anywhere and run **Sabix**. You need Google Chrome installed.
+1. Download **[Sabix.exe](https://github.com/Kejitsu131223/sabix/releases/latest/download/Sabix.exe)** (or pick a version from [Releases](https://github.com/Kejitsu131223/sabix/releases)). It's one file: nothing to unzip or install.
+2. Put it anywhere and run it. You need Google Chrome installed (or let Sabix download Chrome for Testing for you).
 3. If Windows says **"Windows protected your PC"**, click **More info**, then **Run anyway**. Sabix isn't code-signed yet, so Windows doesn't recognise it.
 
-## Free and Premium
+**Updates install themselves.** Sabix checks this page's latest release, downloads it, checks it was signed by Sabix, and asks you to restart. Your profiles, logins and test reports live in your own `.sabix` folder, so updates never touch them.
 
-One download for everyone. Everything works in Free.
+## Use it from your AI
 
-| | Free | Premium |
-|---|---|---|
-| Browsers at once | 1 | Unlimited |
-| Crawls at once | 1 | 3 |
-| Account | None | Log in inside the app |
+`Sabix.exe` is also an MCP server: run as `Sabix.exe mcp`, it gives Claude, Cursor, OpenCode and other MCP apps 63 browser tools. The app's **AI tools** screen shows the setup for each one with your own path filled in, ready to copy. For example:
 
-Premium is sold in the Sabix Discord server (USDC on Solana, or a voucher).
+**Claude Code**
+
+```powershell
+claude mcp add sabix --scope user -- "C:\path\to\Sabix.exe" mcp
+```
+
+**Claude Desktop** (Settings → Developer → Edit Config) or **Cursor** (`~/.cursor/mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "sabix": { "command": "C:\\path\\to\\Sabix.exe", "args": ["mcp"] }
+  }
+}
+```
+
+The AI learns how to use Sabix by itself: its first tool, `guide`, gives the full how-to (the usual flow, every tool, profiles and logins, proxies, crawls, limits). For Claude Code, the AI tools screen can also add it as a skill, so Claude knows when to reach for Sabix without being told.
+
+Updates replace the exe in place, so you set this up once.
+
+## Free
+
+Sabix is free. Every feature works, with one browser and one crawl at a time.
+
+Premium, which lifts that limit, isn't available yet. Watch #announcements in the Sabix Discord server for news, and please don't send any payment before then.
 
 ## Good to know
 
