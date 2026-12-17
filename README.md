@@ -54,7 +54,7 @@ Run the same test yourself on the app's **Detection test** screen. These sites c
 - **Stay logged in.** Each profile keeps its own cookies, logins and identity. Log in by hand once, then let a script or an AI carry on in that same window.
 - **Work in the background.** The browser can run in a real but invisible window that never steals your keyboard, so you keep using your PC. When a site needs you (a CAPTCHA or a 2FA code) the window pops up, you do it, and it hides again.
 - **Proxies done properly.** HTTP and SOCKS5 with passwords. Timezone, language and WebRTC follow the proxy, so they don't give you away.
-- **Pull data out.** Turn pages into Markdown, pick out fields with CSS or XPath, crawl whole sites (it respects robots.txt), or fetch a page in about a second without opening the browser.
+- **Pull data out.** Turn pages into Markdown, pick out fields with CSS or XPath, crawl whole sites, or fetch a page in about a second without opening the browser.
 - **Network control.** Watch every request, block ads and trackers, mock responses, set headers.
 
 ## Install
@@ -67,7 +67,7 @@ Run the same test yourself on the app's **Detection test** screen. These sites c
 
 ## Use it from your AI
 
-`Sabix.exe` is also an MCP server: run as `Sabix.exe mcp`, it gives Claude, Cursor, OpenCode and other MCP apps 63 browser tools. The app's **AI tools** screen shows the setup for each one with your own path filled in, ready to copy. For example:
+`Sabix.exe` is also an MCP server: run as `Sabix.exe mcp`, it gives Claude, Cursor, OpenCode and other MCP apps 63 browser tools. The app's **AI tools** screen connects Claude Code, Claude Desktop, Cursor, OpenCode and Codex in one click (restart the app afterwards), and shows the setup with your own path filled in for any other app. To set it up by hand:
 
 **Claude Code**
 
